@@ -1,6 +1,6 @@
 **What is AequilibraE?**
 
-AequilibraE is a transportation modeling add-on for QGIS, which is intended to be a full-fledged transportation modeling platform. Leveraging very efficient algorithms and the best open source GIS platform available in the market. AequilibraE, however, does not intend to compete with or replace available commercial software rather it is to serve as a good (free) alternative for projects of low to medium complexity.
+AequilibraE is a transportation modeling add-on for QGIS, which is intended to be a full-fledged transportation modeling platform. Leveraging very efficient algorithms and the best open source GIS platform available in the market. AequilibraE, however, does not intend to compete with or replace available commercial software rather it is to serve as a great alternative for projects of low to medium complexity, with the added advantage of being free.
 
 ***
 
