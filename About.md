@@ -7,13 +7,15 @@ AequilibraE is a transportation modeling add-on for QGIS, which is intended to b
 **Why is it been developed?**
 
 AequilibraE’s development is motivated by the cumbersome nature of most if not all the free transportation planning tools available in the market today. Another motivation is the high cost of acquiring commercial transportation software licence(s).Lastly and very crucially, commercial software are always a black box which preclude users from accessing the intermediate results of their algorithms.
-***
 
+***
 
 **Target users**
 
 Students and researchers that want full control over the tool being used will be the most likely users of this tool. 
 Smaller planning agencies and independent consultants that lack the resources to purchase commercial software might leverage the use of AequilibraE in a professional environment. Lastly, open-Source enthusiasts that plan to develop AequilibraE further and hone their programming skills in the way might also form an important set of users.
+
+***
 
 
 **Computational performance**
@@ -23,9 +25,11 @@ Two topics that are central to the computational performance of the AequilibraE 
 In terms of algorithm implementation, it is important to highlight that the package's algorithms are written in a mix of Python and Cython, with the really intensive ones (e.g. traffic assignment) written in Cython, while the rest is written in Python.
 * Data reading and Writing through QGIS.
 Regarding data reading, it should be noted that reading data from layers (data only or shapefiles) through QGIS is rather slow, which might result in longer run times due specifically to data reading. This architecture, however, addresses this concern because of its able to read data directly from disk due to its better user interface.
+
 ***
 
 **User proofing**
 
-Arguably one of the most important features of a good software is being user-proof.  Although there has been some time and effort spent in trying to make the software catch errors before they occur instead of having python raising errors and exceptions, there is still much to be done in this area
+Arguably one of the most important features of a good software is being user-proof.  Although there has been some time and effort spent in trying to make the software catch errors before they occur instead of having python raising errors and exceptions, there is still much to be done in this area.
+
 ***
