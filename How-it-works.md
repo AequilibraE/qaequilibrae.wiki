@@ -1,0 +1,1 @@
+Transportation modelling, which branches out from the broader transportation planning discipline involves the development of  computer-based and other types of models as a representation of the various interactions that occur within a transportation system. which enables transportation stakeholder study agents behaviours and interactions within the transportation systems. As 
