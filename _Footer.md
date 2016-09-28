@@ -1,1 +1,1 @@
-A QGIS plugin
+Latest Version: 0.31
