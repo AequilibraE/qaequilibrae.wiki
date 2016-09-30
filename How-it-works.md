@@ -1,6 +1,6 @@
 **Introduction**
 
-[Transportation modelling](https://en.wikibooks.org/wiki/Fundamentals_of_Transportation/Modeling) branches out from the broader transportation planning discipline involves the development of  computer-based and other types of models as a representation of real life transportation systems and enables transportation stakeholder, to study agents behaviour and interactions within the transportation system. For further information visit: (http://www.transportmodeller.com/). Traditional four-step transportation modelling involves trip generation, trip distribution, modal split and traffic assignment. As a plugin, AequilibraE, now adds this functionality to the QGIS platform. The transportation planning procedures which can be presently be found on AequilibraE are:
+[Transportation modelling](https://en.wikibooks.org/wiki/Fundamentals_of_Transportation/Modeling) branches out from the broader transportation planning discipline involves the development of  computer-based and other types of models as a representation of real life transportation systems and enables transportation stakeholder, to study agents behaviour and interactions within the transportation system. Traditional four-step transportation modelling involves trip generation, trip distribution, modal split and traffic assignment. As a plugin, AequilibraE, now adds this functionality to the QGIS platform. The transportation planning procedures which can be presently be found on AequilibraE are:
 
 
 **Network preparation**
