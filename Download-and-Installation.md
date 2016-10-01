@@ -6,7 +6,7 @@ You can get AequilibraE [HERE](https://github.com/AequilibraE/AequilibraE)
 
 Option: Github
 * Download the plugin from the github repository.
-* Extract to the folder to C:\Users\UserName\.qgis2\python\plugins folder.
+* Extract to the folder to `C:\Users\UserName\.qgis2\python\plugins` folder.
 * Open QGIS and select the menu `Plugins>>Manage and Install Plugins`. 
 * check the box next to AequilibraE.
 
