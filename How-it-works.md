@@ -1,4 +1,4 @@
-**The Plugin is actively still under development so this page is not complete. It will receive significant revisions as more features are added.**
+**The Plugin is still actively being developed so this page is not complete. It will receive significant revisions as more features are added.**
 
 ### **Introduction**
 
