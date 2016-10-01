@@ -1,1 +1,0 @@
-**The Plugin is still actively being developed so this section is not complete. It will receive significant revisions as more features are added.**
