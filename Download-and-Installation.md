@@ -17,4 +17,4 @@ Option 2: QGIS plugin repository
 
 **Notes**
 * The current version 0.31 is only available for QGIS 2.16 and newer
-* The plugin is only available for windows (Mac and Linux versions will be available shortly!!!)
+* The plugin is only available for windows (Mac and Linux versions will be available shortly)!!!
