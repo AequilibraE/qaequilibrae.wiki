@@ -1,12 +1,12 @@
 **What is AequilibraE?**
 
-AequilibraE is a transportation modeling add-on for QGIS, which is intended to be a full-fledged transportation modeling platform. Leveraging very efficient algorithms and the best open source GIS platform available in the market. AequilibraE, however, does not intend to compete with or replace available commercial software rather it is to serve as a great alternative for projects of low to medium complexity, with the added advantage of being free.
+AequilibraE is a transportation modelling add-on for QGIS, which is intended to be a full-fledged transportation modelling platform, leveraging very efficient algorithms and the best open source GIS platform available in the market. AequilibraE, however, does not intend to compete with or replace available commercial software rather it is to serve as a great alternative for projects of low to medium complexity, with the added advantage of being free.
 
 ***
 
 **Why is it been developed?**
 
-AequilibraE’s development is motivated by the cumbersome nature of most if not all the free transportation planning tools available in the market today. Another motivation is the high cost of acquiring commercial transportation software licence(s).Lastly and very crucially, commercial software are always a black box which preclude users from accessing the intermediate results of their algorithms.
+AequilibraE’s development is motivated by the cumbersome nature of most if not all the free transportation planning tools available in the market today. Another motivation is the high cost of acquiring commercial transportation software licence(s).Lastly and very crucially, commercial software is usually a black box which precludes users from accessing the intermediate results of their algorithms.
 
 ***
 
@@ -24,7 +24,7 @@ Two topics that are central to the computational performance of the AequilibraE 
 * Algorithm implementation 
 In terms of algorithm implementation, it is important to highlight that the package's algorithms are written in a mix of Python and Cython, with the really intensive ones (e.g. traffic assignment) written in Cython, while the rest is written in Python.
 * Data reading and Writing through QGIS.
-Regarding data reading, it should be noted that reading data from layers (data only or shapefiles) through QGIS is rather slow, which might result in longer run times due specifically to data reading. This architecture, however, addresses this concern because of its able to read data directly from disk due to its better user interface.
+Regarding data reading, it should be noted that reading data from layers (data only or shapefiles) through QGIS is rather slow, which might result in longer run times due specifically to data reading. This architecture, however, addresses this concern since it is able to read data directly from disk due to its better user interface.
 
 ***
 
