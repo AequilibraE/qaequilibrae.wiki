@@ -14,7 +14,7 @@ As a plugin, AequilibraE adds transportation modelling functionality to the QGIS
 
 **GIS Tools**
 * Node to area aggregation
-* Geotag Utility
+* Geotag Utility (Simple tag)
 
 **Other utilities**
 * Network Preparation
