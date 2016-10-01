@@ -30,6 +30,6 @@ Regarding data reading, it should be noted that reading data from layers (data o
 
 **User proofing**
 
-Arguably one of the most important features of a good software is being user-proof.  Although there has been some time and effort spent in trying to make the software catch errors before they occur instead of having python raising errors and exceptions, there is still much to be done in this area.
+Arguably one of the most important features of a good software is being user-proof.  Although there has been some time and effort spent in trying to make the software catch errors before they occur instead of having python raising errors and exceptions, AequilibraE is work in progress and there is still much to be done in this area.
 
 ***
