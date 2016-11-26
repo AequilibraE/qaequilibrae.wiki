@@ -5,7 +5,7 @@ As all commercial packages for transportation modelling, AequilibraE also has a 
   - Contains all members of the Graph object
 
 2 *.AEP (Path file)
-  - Memory mapped Numpy array (https://docs.scipy.org/doc/numpy/reference/generated/numpy.memmap.html)
+  - [Memory Mapped NumPy array](https://docs.scipy.org/doc/numpy/reference/generated/numpy.memmap.html)
   - Three dimensional array: (Zone of origin, Node ID, [predecessor, connector Link])
 
 3 *.AES (Select link analysis)
