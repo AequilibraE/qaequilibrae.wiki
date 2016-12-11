@@ -9,6 +9,8 @@ As all commercial packages for transportation modelling, AequilibraE also has a 
   - Three dimensional array: (Zone of origin, Node ID, [predecessor, connector Link])
 
 3 *.AES (Select link analysis)
+  - [Memory Mapped NumPy array](https://docs.scipy.org/doc/numpy/reference/generated/numpy.memmap.html)
+  - Three dimensional array: (Zone of origin, Zone of Destination, Query ID)
 
 4 *.AED (Data dictionary)
   - Text file with the dimensions of files saved as memory mapped Numpy arrays.  This is the case for *.AEP and *.AES files, that cannot be loaded as simple Numpy arrays pickled to disk. This file type will also be created for all future binary data saved to disk
