@@ -16,7 +16,7 @@ The following features will be coming to future versions of the matrix:
 The data specification can be found on the source code (aequilibrae_matrix.py), but its current version can be found here:
 
 What | Size | Shape | Offset
---- | :---: | :---: | ---
+--- | :---: | :---: | ---:
 Version | uint8 | 1 | 0
 Compress flag | uint8 | 1 | 1
 Number of cells on a compressed matrix  | uint64 | 1 | 2
