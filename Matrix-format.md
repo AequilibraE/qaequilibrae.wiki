@@ -11,7 +11,7 @@ The first version of the matrix (1) will be released with AequilibraE 0.4, and h
 The following features will be coming to future versions of the matrix:
 * Compressed row format (CSR)
 * Compressing and decompressing matrix files
-* On-memory matrix type
+* On-memory temporary matrix
 
 The data specification can be found on the source code (aequilibrae_matrix.py), but its current version can be found here:
 
