@@ -41,7 +41,7 @@ Data types can be: 0 for Integers, 1 for float. New data types might be availabl
 # Empty cells
 The convention for empty cells is critical for the appropriate use of this format.
 The consideration of empty values varies between integer and float matrix types due to features existing in [NumPy](http://www.numpy.org/). The values used for each data type are the following:
-* Float matrices: Empty cells are represented as np.nan
+* Float matrices: Empty cells are represented as **np.nan**
 * Integer matrices, empty values are represented as the minimum value that such datatype can take. [NumPy data types](https://docs.scipy.org/doc/numpy-1.13.0/user/basics.types.html)
 
 PS - The maximum dimensions of the matrix can be changed in the future, but the existing limits are less limiting than the computer hardware currently available 
