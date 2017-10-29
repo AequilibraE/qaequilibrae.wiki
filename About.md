@@ -6,7 +6,7 @@ AequilibraE is a transportation modelling add-on for QGIS, which is intended to 
 
 **Why is it been developed?**
 
-AequilibraE’s development is motivated by the cumbersome nature of most if not all the free transportation planning tools available in the market today. Another motivation is the high cost of acquiring commercial transportation software licence(s).Lastly and very crucially, commercial software is usually a black box which precludes users from accessing the intermediate results of their algorithms.
+AequilibraE’s development is motivated by the cumbersome nature of most if not all the free transportation planning tools available in the market today. Another motivation is the high cost of acquiring commercial transportation software licence(s).Lastly and very crucially, commercial software is usually a black box which precludes users from accessing the intermediate results of their algorithms for building new algorithms and tools, which is paramount for research.
 
 ***
 

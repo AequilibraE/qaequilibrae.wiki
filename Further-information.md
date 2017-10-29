@@ -1,4 +1,4 @@
-**This project was conceived by Pedro Carmago (PhD)**
+**This project was created and is maintained by Pedro Carmago, PhD**
 
 Join the conversation at: https://groups.google.com/forum/#!forum/aequilibrae
 
