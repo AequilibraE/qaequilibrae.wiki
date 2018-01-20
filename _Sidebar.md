@@ -27,4 +27,4 @@
 * [[Releases|https://github.com/osPlanning/omx-cpp]]
 * [[QGIS plugins|https://plugins.qgis.org/plugins/AequilibraE/]]
 * [[QGIS|http://qgis.org]]
-* [[XL-Optim|https://xl-optim.com]]
+* [[XL-Optim|http://xl-optim.com]]
