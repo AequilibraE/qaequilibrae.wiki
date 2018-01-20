@@ -4,11 +4,13 @@ You can get AequilibraE [HERE](https://github.com/AequilibraE/AequilibraE)
 
 **Installation**
 
-Option: Github
+Option: Github (on Windows, but it is equivalent for Linux and Mac)
 * Download the plugin from the github repository.
-* Extract to the folder to `C:\Users\UserName\.qgis2\python\plugins` folder.
+* Extract to the folder to `C:\Users\YOUR_USER_NAME\.qgis2\python\plugins` folder.
 * Open QGIS and select the menu `Plugins>>Manage and Install Plugins`. 
 * check the box next to AequilibraE.
+* Inside the AequilibraE menu, select to download binaries
+* Restart QGIS 
 
 Option 2: QGIS plugin repository
 * Go to the `Plugins>>Manage and Install Plugins` menu in qgis.
