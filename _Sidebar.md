@@ -1,25 +1,25 @@
 * [[Home]]
 * [[About]]
 * [[FAQ]]
-* [[Supporting-AequilibraE]]
+* [[Supporting AequilibraE]]
 
 
 ### Modules
-* [[Trip-Distribution]]
-* [[Traffic-Assignment]]
+* [[Trip Distribution]]
+* [[Traffic Assignment]]
 
 
-
-### Python API
+### API Examples
+* [[Importing FAF Matrices.md]]
 
 
 ### Formats and data
-* [[File-Types-and-reserved-fields]]
-* [[Matrix-format]]
+* [[File types and reserved fields]]
+* [[Matrix format]]
 
 
 ### Instructions and training
-* [[Download-and-Installation]]
+* [[Download and installation]]
 * [[Video tutorials|https://www.youtube.com/watch?v=GXVfPuW84p4&list=PLdiSu_6yrzc5OtDnPXZ1PEAw2bEeEUJoY]]
 
 
