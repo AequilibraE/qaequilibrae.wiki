@@ -37,6 +37,7 @@ for y in mat_years
 mat = AequilibraeMatrix()
 mat.create_empty()
 
-
-
 ```
+
+
+In case you prefer the Jupyter notebook: 

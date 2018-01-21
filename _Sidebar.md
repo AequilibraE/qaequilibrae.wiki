@@ -10,7 +10,8 @@
 
 
 ### API Examples
-* [[Importing FAF Matrices.ipynb]]
+* [[Importing FAF Matrices]]
+* [[API examples|https://github.com/AequilibraE/examples_api]]
 
 
 ### Formats and data
