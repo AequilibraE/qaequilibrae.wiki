@@ -10,7 +10,7 @@
 
 
 ### API Examples
-* [[Importing FAF Matrices.md]]
+* [[Importing FAF Matrices.ipynb]]
 
 
 ### Formats and data
