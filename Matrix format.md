@@ -31,8 +31,8 @@ Number of matrix cores | uint8 | 1 | 14
 Number of indices | uint8 | 1 | 15
 Data Type | uint8 | 1 | 16
 Data size | uint8 | 1 | 17
-Matrix name | S20 | cores | 18
-Matrix description | S144 | cores | 38
+Matrix name | S20 | 1 | 18
+Matrix description | S144 | 1 | 38
 Matrix core names | S50 | cores | 182
 index names | S20 | indices | 182+(cores    * 50)
 indices| uint64 | zones x indices | 182+(cores    * 50)+(indices    * 20)
